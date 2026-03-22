@@ -1,0 +1,101 @@
+.student-spotlight {
+  padding: 6rem 0;
+}
+
+.student-spotlight__header {
+  margin: -1rem 0 1.5rem;
+}
+
+.student-spotlight__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background: rgba(20, 23, 29, 0.06);
+  color: var(--gray-700);
+  font-size: 0.9rem;
+}
+
+.student-spotlight__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.student-spotlight__card {
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(180deg, rgba(255, 250, 243, 0.96), rgba(244, 235, 223, 0.92));
+  border: 1px solid rgba(178, 135, 75, 0.14);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.student-spotlight__card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.student-spotlight__image-wrap {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+}
+
+.student-spotlight__image-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(17, 18, 24, 0.24));
+}
+
+.student-spotlight__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.student-spotlight__card:hover .student-spotlight__image {
+  transform: scale(1.06);
+}
+
+.student-spotlight__content {
+  display: grid;
+  gap: 0.7rem;
+  padding: 1.5rem;
+}
+
+.student-spotlight__month {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--primary-color);
+}
+
+.student-spotlight__name {
+  font-size: 1.45rem;
+  color: var(--gray-900);
+}
+
+.student-spotlight__title {
+  color: var(--accent-color);
+  font-weight: 700;
+}
+
+.student-spotlight__achievement {
+  color: var(--text-light);
+  line-height: 1.85;
+}
+
+.student-spotlight__rank {
+  justify-self: start;
+  padding: 0.45rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: rgba(20, 23, 29, 0.06);
+  color: var(--gray-700);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,37 @@
+.home-page {
+  display: block;
+  position: relative;
+  background:
+    linear-gradient(180deg, #121216 0%, #1a1b20 28%, #f7f2ee 28%, #f7f2ee 100%);
+}
+
+.home-page > section {
+  position: relative;
+}
+
+.home-page > section::before {
+  content: "";
+  position: absolute;
+  inset: auto auto 12% 4%;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: var(--gradient-glow);
+  opacity: 0.3;
+  filter: blur(18px);
+  pointer-events: none;
+}
+
+.home-page > section:nth-child(odd)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, transparent, rgba(19, 18, 17, 0.025), transparent);
+  opacity: 0.35;
+}
+
+.home-page > section:first-child::after {
+  display: none;
+}

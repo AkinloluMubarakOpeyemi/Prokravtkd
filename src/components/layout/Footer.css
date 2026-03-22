@@ -1,0 +1,125 @@
+.footer {
+  padding: 5rem 0 2.5rem;
+  margin-top: 2rem;
+  background: linear-gradient(180deg, rgba(10, 10, 13, 0.98), rgba(17, 18, 22, 1));
+  color: rgba(255, 250, 243, 0.88);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.8rem;
+  padding: 2.2rem;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at top right, rgba(239, 43, 45, 0.18), transparent 28%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow-lg);
+}
+
+.footer-column {
+  display: grid;
+  gap: 1rem;
+}
+
+.footer-logo-image {
+  width: 88px;
+  height: 88px;
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: var(--shadow-md);
+}
+
+.footer-description,
+.footer-link,
+.contact-item,
+.hours-item {
+  color: rgba(255, 250, 243, 0.72);
+  line-height: 1.8;
+}
+
+.footer-heading {
+  color: var(--light-strong);
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.footer-list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.footer-link {
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.footer-link:hover {
+  color: var(--primary-light);
+  transform: translateX(4px);
+}
+
+.social-links {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.social-link {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--light-strong);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.social-link__icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  display: inline-flex;
+}
+
+.social-link__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.social-link:hover {
+  transform: translateY(-4px);
+  background: var(--gradient-primary);
+}
+
+.footer-bottom {
+  margin-top: 1.5rem;
+  padding-top: 1.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.7rem;
+  color: rgba(255, 250, 243, 0.6);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 980px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding-top: 4rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    padding: 1.6rem;
+  }
+}

@@ -1,0 +1,40 @@
+.highlights {
+  padding: 2rem 0 6rem;
+}
+
+.highlights__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.highlights__card {
+  position: relative;
+  overflow: hidden;
+  padding: 1.55rem;
+  border-radius: var(--radius-md);
+  background:
+    radial-gradient(circle at top right, rgba(199, 156, 93, 0.16), transparent 34%),
+    linear-gradient(180deg, rgba(10, 19, 40, 0.98), rgba(22, 24, 31, 0.96));
+  color: #f9fafb;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.highlights__card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.highlights__value {
+  margin: 0;
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--primary-light);
+}
+
+.highlights__label {
+  margin: 0.35rem 0 0;
+  color: rgba(255, 250, 243, 0.72);
+}

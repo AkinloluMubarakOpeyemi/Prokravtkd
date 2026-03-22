@@ -1,0 +1,16 @@
+.progress-system {
+  padding: 6rem 0;
+}
+
+.progress-system__panel {
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at top right, rgba(199, 156, 93, 0.2), transparent 22%),
+    linear-gradient(180deg, rgba(255, 250, 243, 0.88), rgba(245, 239, 229, 0.96));
+  color: var(--text-light);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(178, 135, 75, 0.14);
+  line-height: 1.9;
+  animation: fadeUp 0.8s ease both;
+}

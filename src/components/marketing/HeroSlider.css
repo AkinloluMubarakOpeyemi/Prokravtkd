@@ -1,0 +1,374 @@
+.hero-slider {
+  position: relative;
+  padding: 2rem 0 2rem;
+}
+
+.hero-slider__card {
+  position: relative;
+  overflow: hidden;
+  min-height: min(760px, calc(100vh - 5rem));
+  padding: clamp(2rem, 4vw, 3.5rem);
+  border-radius: 0 0 54px 54px;
+  background:
+    linear-gradient(135deg, rgba(10, 10, 13, 0.96), rgba(29, 10, 14, 0.94) 44%, rgba(83, 11, 16, 0.92) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent 38%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow-xl);
+  isolation: isolate;
+}
+
+.hero-slider__card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(135deg, rgba(0, 0, 0, 0.65), transparent 80%);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.hero-slider__mesh {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(12px);
+  animation: pulseGlow 7s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.hero-slider__mesh--blue {
+  top: -8rem;
+  left: -3rem;
+  width: 360px;
+  height: 360px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.hero-slider__mesh--gold {
+  top: 14%;
+  right: 8%;
+  width: 280px;
+  height: 280px;
+  background: rgba(239, 43, 45, 0.24);
+  animation-delay: 1.2s;
+}
+
+.hero-slider__mesh--red {
+  right: -5rem;
+  bottom: -6rem;
+  width: 320px;
+  height: 320px;
+  background: rgba(255, 122, 117, 0.2);
+  animation-delay: 2.2s;
+}
+
+.hero-slider__content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(360px, 0.9fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+  min-height: inherit;
+}
+
+.hero-slider__copy,
+.hero-slider__showcase {
+  animation: fadeUp 0.8s ease both;
+}
+
+.hero-slider__copy {
+  max-width: 640px;
+  padding-block: 0.8rem;
+}
+
+.hero-slider__brand-tag {
+  display: inline-block;
+  margin-bottom: 1.15rem;
+  padding: 0.48rem 0.82rem;
+  border-radius: var(--radius-pill);
+  color: rgba(255, 250, 243, 0.84);
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-slider__title {
+  max-width: 11ch;
+  margin-bottom: 1.15rem;
+  color: var(--light-strong);
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: clamp(2.25rem, 4.9vw, 4.35rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.hero-slider__description {
+  max-width: 58ch;
+  margin-bottom: 1.8rem;
+  color: rgba(255, 250, 243, 0.78);
+  font-size: 1.02rem;
+  line-height: 1.85;
+}
+
+.hero-slider__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.hero-slider__pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.45rem;
+}
+
+.hero-slider__pillars span {
+  padding: 0.62rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  color: rgba(255, 250, 243, 0.88);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.hero-slider__showcase {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+  align-content: center;
+  justify-items: stretch;
+  width: min(100%, 520px);
+  justify-self: end;
+  min-height: 100%;
+  animation-delay: 0.12s;
+}
+
+.hero-slider__badge {
+  justify-self: end;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-pill);
+  color: var(--light-strong);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-slider__visual {
+  position: relative;
+  min-height: 420px;
+  border-radius: 34px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 60% 38%, rgba(255, 255, 255, 0.1), transparent 18%),
+    radial-gradient(circle at center, rgba(239, 43, 45, 0.28), transparent 52%),
+    linear-gradient(135deg, rgba(19, 19, 24, 0.92), rgba(95, 14, 19, 0.85));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow-xl);
+}
+
+.hero-slider__visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(115deg, rgba(255, 255, 255, 0.04) 18%, transparent 18% 48%, rgba(255, 255, 255, 0.04) 48% 56%, transparent 56%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent 35%);
+  pointer-events: none;
+}
+
+.hero-slider__visual-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-slider__visual-ring--one {
+  width: 330px;
+  height: 330px;
+  right: 5%;
+  top: 10%;
+}
+
+.hero-slider__visual-ring--two {
+  width: 260px;
+  height: 260px;
+  right: 12%;
+  top: 18%;
+}
+
+.hero-slider__visual-ring--three {
+  width: 420px;
+  height: 420px;
+  right: -10%;
+  bottom: -18%;
+  border-color: rgba(255, 107, 105, 0.22);
+}
+
+.hero-slider__athlete {
+  position: absolute;
+  right: -1.2rem;
+  bottom: 0;
+  width: min(100%, 470px);
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  mix-blend-mode: screen;
+}
+
+.hero-slider__panel {
+  position: relative;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: var(--shadow-lg);
+  backdrop-filter: blur(14px);
+}
+
+.hero-slider__panel--feature {
+  padding: 1.9rem;
+  background:
+    linear-gradient(180deg, rgba(14, 14, 18, 0.78), rgba(14, 14, 18, 0.6)),
+    radial-gradient(circle at top right, rgba(239, 43, 45, 0.18), transparent 36%);
+}
+
+.hero-slider__panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.hero-slider__panel-label {
+  color: var(--accent-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.hero-slider__panel-chip {
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 250, 243, 0.88);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.hero-slider__feature-title {
+  display: block;
+  margin-bottom: 1.35rem;
+  color: var(--light-strong);
+  font-size: 1.92rem;
+  line-height: 1.18;
+  text-transform: uppercase;
+}
+
+.hero-slider__program-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.hero-slider__program-card {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1rem;
+  border-radius: 22px;
+  background: rgba(9, 9, 12, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-slider__program-card span {
+  color: rgba(255, 250, 243, 0.64);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+}
+
+.hero-slider__program-card strong {
+  color: var(--light-strong);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 1080px) {
+  .hero-slider__content {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-slider__title {
+    max-width: 12ch;
+  }
+
+  .hero-slider__showcase {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-slider {
+    padding-top: 2.8rem;
+  }
+
+  .hero-slider__card {
+    min-height: auto;
+    border-radius: 30px;
+  }
+
+  .hero-slider__showcase,
+  .hero-slider__program-grid {
+    width: 100%;
+  }
+
+  .hero-slider__visual {
+    min-height: 360px;
+  }
+
+  .hero-slider__athlete {
+    right: 0;
+    width: 100%;
+  }
+
+  .hero-slider__program-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-slider__badge {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero-slider__card {
+    padding: 1.4rem;
+  }
+
+  .hero-slider__title {
+    max-width: none;
+    font-size: clamp(2rem, 10vw, 3rem);
+  }
+
+  .hero-slider__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-slider__panel-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

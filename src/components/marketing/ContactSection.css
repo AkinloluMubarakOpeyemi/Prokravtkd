@@ -1,0 +1,28 @@
+.contact-section {
+  padding: 6rem 0 5rem;
+}
+
+.contact-section__card {
+  padding: 2.5rem;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at top right, rgba(199, 156, 93, 0.24), transparent 24%),
+    linear-gradient(135deg, rgba(24, 27, 33, 0.97), rgba(35, 40, 48, 0.95));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow-xl);
+}
+
+.contact-section__card .section-heading-title,
+.contact-section__card .section-heading-subtitle {
+  color: var(--light-strong);
+}
+
+.contact-section__card .section-heading-subtitle {
+  color: rgba(255, 250, 243, 0.74);
+}
+
+.contact-section__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}

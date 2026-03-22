@@ -1,0 +1,76 @@
+.login-page {
+  padding: 7rem 0 5rem;
+}
+
+.login-page__shell {
+  padding: 2.25rem;
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at top right, rgba(239, 43, 45, 0.16), transparent 28%),
+    linear-gradient(180deg, rgba(12, 12, 16, 0.98), rgba(24, 24, 30, 0.96));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow-xl);
+  color: var(--light-strong);
+}
+
+.login-page__eyebrow {
+  margin-bottom: 0.9rem;
+  color: var(--accent-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.login-page__title {
+  margin-bottom: 0.9rem;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+}
+
+.login-page__description {
+  max-width: 56ch;
+  margin-bottom: 2rem;
+  color: rgba(255, 250, 243, 0.76);
+  line-height: 1.8;
+}
+
+.login-page__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.login-page__card {
+  padding: 1.5rem;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.login-page__card h2 {
+  margin-bottom: 0.75rem;
+  color: var(--light-strong);
+  font-size: 1.4rem;
+}
+
+.login-page__card p {
+  margin-bottom: 1.1rem;
+  color: rgba(255, 250, 243, 0.72);
+  line-height: 1.75;
+}
+
+.login-page__button {
+  padding: 0.9rem 1.2rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-primary);
+  color: var(--white);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .login-page__grid {
+    grid-template-columns: 1fr;
+  }
+}

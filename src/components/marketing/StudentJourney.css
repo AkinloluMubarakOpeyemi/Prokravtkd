@@ -1,0 +1,34 @@
+.student-journey {
+  padding: 6rem 0;
+}
+
+.student-journey__steps {
+  display: grid;
+  gap: 1.2rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.student-journey__step {
+  padding: 1.4rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 250, 243, 0.86);
+  border: 1px solid rgba(178, 135, 75, 0.14);
+  color: var(--text-light);
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.student-journey__step::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: linear-gradient(180deg, var(--primary-color), var(--accent-color));
+}
+
+.student-journey__step:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
